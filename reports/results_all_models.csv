@@ -1,0 +1,8 @@
+﻿Model,CV accuracy,CV precision,CV recall,CV f1,CV roc_auc,CV roc_auc (std),Train roc_auc,Gap (train - CV) AUC
+Gradient Boosting,0.7344,0.7548,0.686,0.7187,0.8012,0.0037,0.8118,0.0106
+HistGradientBoosting,0.7344,0.7553,0.6852,0.7185,0.8007,0.0032,0.8143,0.0136
+Random Forest (depth=12),0.7332,0.7531,0.6856,0.7177,0.7991,0.0038,0.8601,0.0611
+Logistic Regression,0.7297,0.7632,0.6578,0.7065,0.7944,0.0039,0.795,0.0006
+Decision Tree (depth=5),0.7305,0.7569,0.6709,0.7111,0.7905,0.0036,0.7939,0.0034
+k-NN (k=5),0.6964,0.6965,0.6846,0.6905,0.7442,0.0046,0.8701,0.1259
+Dummy (most_frequent),0.5053,0.0,0.0,0.0,0.5,0.0,0.5,0.0
